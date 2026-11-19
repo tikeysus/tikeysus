@@ -7,9 +7,7 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
-No activity today. Latest public commits are from November 12, 2026:
-
-- [tikeysus/home_directory](https://github.com/tikeysus/home_directory) - [chore(codex): bump model to gpt-6-luna and trust family_archive project](https://github.com/tikeysus/home_directory/commit/eb6188c5f34513e96d8f76f231771b9f74e46d51)
+- [tikeysus/home_directory](https://github.com/tikeysus/home_directory) - [chore(nvim): disable blink.cmp ghost text](https://github.com/tikeysus/home_directory/commit/928fe417977087dfbae558d604ec0133e33b5754)
 <!-- TODAY:END -->
 
 ## Current Focus
