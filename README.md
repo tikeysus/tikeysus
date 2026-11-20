@@ -7,6 +7,8 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
+No activity today. Latest public commits are from November 19, 2026:
+
 - [tikeysus/home_directory](https://github.com/tikeysus/home_directory) - [chore(nvim): disable blink.cmp ghost text](https://github.com/tikeysus/home_directory/commit/928fe417977087dfbae558d604ec0133e33b5754)
 <!-- TODAY:END -->
 
