@@ -7,6 +7,8 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
+No activity today. Latest public commits are from November 23, 2026:
+
 - [tikeysus/stackwatch](https://github.com/tikeysus/stackwatch) - [docs: record verified M0 test run and ctest/skip semantics](https://github.com/tikeysus/stackwatch/commit/6b72f280951d18b383a6824bf7d31bfc0ed93253)
 <!-- TODAY:END -->
 
