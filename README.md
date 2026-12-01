@@ -7,9 +7,7 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
-No activity today. Latest public commits are from November 23, 2026:
-
-- [tikeysus/stackwatch](https://github.com/tikeysus/stackwatch) - [docs: record verified M0 test run and ctest/skip semantics](https://github.com/tikeysus/stackwatch/commit/6b72f280951d18b383a6824bf7d31bfc0ed93253)
+- [tikeysus/stackwatch](https://github.com/tikeysus/stackwatch) - [Merge pull request #9 from tikeysus/m1/tracer-launch-and-wait](https://github.com/tikeysus/stackwatch/commit/ad4d42f367d122d1fd152d18215e6ea3a3ee395b)
 <!-- TODAY:END -->
 
 ## Current Focus
