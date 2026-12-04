@@ -7,9 +7,9 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
-No activity today. Latest public commits are from November 30, 2026:
+No activity today. Latest public commits are from December 3, 2026:
 
-- [tikeysus/stackwatch](https://github.com/tikeysus/stackwatch) - [Merge pull request #9 from tikeysus/m1/tracer-launch-and-wait](https://github.com/tikeysus/stackwatch/commit/ad4d42f367d122d1fd152d18215e6ea3a3ee395b)
+- [tikeysus/trainingOS](https://github.com/tikeysus/trainingOS) - [Merge pull request #72 from tikeysus/research/garmin-connect-api](https://github.com/tikeysus/trainingOS/commit/d18bba5b4287b55df9d98595d24a68b37aba3189)
 <!-- TODAY:END -->
 
 ## Current Focus
