@@ -7,9 +7,7 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
-No activity today. Latest public commits are from December 4, 2026:
-
-- [tikeysus/stackwatch](https://github.com/tikeysus/stackwatch) - [Merge pull request #10 from tikeysus/m1/pie-load-bias](https://github.com/tikeysus/stackwatch/commit/2f85add4f4ceb8da3be67a6d2a8ab28313dd88b1)
+- [tikeysus/brothers_karamazov](https://github.com/tikeysus/brothers_karamazov) - [Notes on the bpe article, diagram to be added still.](https://github.com/tikeysus/brothers_karamazov/commit/8719158d8cc267c85c4e0681875262d0bcd71ab3)
 <!-- TODAY:END -->
 
 ## Current Focus
