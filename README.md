@@ -7,9 +7,7 @@ I'm a third-year Computer Science student in the BSc(Hons) program at Toronto Me
 ## What I Did Today
 
 <!-- TODAY:START -->
-No activity today. Latest public commits are from December 5, 2026:
-
-- [tikeysus/brothers_karamazov](https://github.com/tikeysus/brothers_karamazov) - [Notes on the bpe article, diagram to be added still.](https://github.com/tikeysus/brothers_karamazov/commit/8719158d8cc267c85c4e0681875262d0bcd71ab3)
+- [tikeysus/cps843-final-project](https://github.com/tikeysus/cps843-final-project) - [chore: add darwin arm64 timing results](https://github.com/tikeysus/cps843-final-project/commit/a1cd454ea029a74ed3108f4ba7184caf23d5b133)
 <!-- TODAY:END -->
 
 ## Current Focus
